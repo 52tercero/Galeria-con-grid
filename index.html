@@ -1,0 +1,126 @@
+﻿<!doctype html>
+<html lang="es">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1" />
+		<title>Galería en Grid Profesional</title>
+		<link rel="stylesheet" href="styles.css" />
+	</head>
+	<body>
+		<header class="site-header">
+			<h1 class="site-title">Galería Profesional</h1>
+			<p class="site-sub">Galería responsive con CSS Grid, filtros y lightbox accesible</p>
+		</header>
+
+		<main class="container">
+			<section class="controls" aria-label="Filtros de galería">
+				<div class="filters" role="tablist" aria-label="Categorías">
+					<button class="filter active" data-filter="all">Todas</button>
+					<button class="filter" data-filter="nature">Naturaleza</button>
+					<button class="filter" data-filter="architecture">Arquitectura</button>
+					<button class="filter" data-filter="people">Personas</button>
+					<button class="filter" data-filter="product">Producto</button>
+				</div>
+				<div class="search-wrap">
+					<input id="search" type="search" placeholder="Buscar por título..." aria-label="Buscar imágenes" />
+				</div>
+			</section>
+
+			<section class="gallery" id="gallery" aria-live="polite">
+				<!-- Cada item tiene data-category y data-title; las imágenes se cargan perezosamente -->
+
+				<figure class="card" data-category="nature" data-title="Montañas al amanecer">
+					<button class="card-btn" aria-label="Abrir Montañas al amanecer">
+						<img data-src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1200&auto=format&fit=crop" alt="Montañas con niebla" loading="lazy" />
+						<figcaption>Montañas al amanecer</figcaption>
+					</button>
+				</figure>
+
+				<figure class="card" data-category="architecture" data-title="Puente moderno">
+					<button class="card-btn" aria-label="Abrir Puente moderno">
+						<img data-src="https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&w=1200&auto=format&fit=crop" alt="Puente moderno sobre río" loading="lazy" />
+						<figcaption>Puente moderno</figcaption>
+					</button>
+				</figure>
+
+				<figure class="card" data-category="people" data-title="Retrato alegre">
+					<button class="card-btn" aria-label="Abrir Retrato alegre">
+						<img data-src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=1200&auto=format&fit=crop" alt="Retrato de persona sonriendo" loading="lazy" />
+						<figcaption>Retrato alegre</figcaption>
+					</button>
+				</figure>
+
+				<figure class="card" data-category="product" data-title="Producto en display">
+					<button class="card-btn" aria-label="Abrir Producto en display">
+						<img data-src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1200&auto=format&fit=crop" alt="Producto sobre fondo neutro" loading="lazy" />
+						<figcaption>Producto en display</figcaption>
+					</button>
+				</figure>
+
+				<figure class="card" data-category="nature" data-title="Bosque otoñal">
+					<button class="card-btn" aria-label="Abrir Bosque otoñal">
+						<img data-src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Camino en bosque otoñal" loading="lazy" />
+						<figcaption>Bosque otoñal</figcaption>
+					</button>
+				</figure>
+
+				<figure class="card" data-category="architecture" data-title="Interior minimalista">
+					<button class="card-btn" aria-label="Abrir Interior minimalista">
+						<img data-src="https://images.unsplash.com/photo-1505691723518-36a7b9d2bbf7?q=80&w=1200&auto=format&fit=crop" alt="Interior minimalista con mobiliario" loading="lazy" />
+						<figcaption>Interior minimalista</figcaption>
+					</button>
+				</figure>
+
+				<figure class="card" data-category="people" data-title="Grupo de trabajo">
+					<button class="card-btn" aria-label="Abrir Grupo de trabajo">
+						<img data-src="https://images.unsplash.com/photo-1556761175-129418cb2dfe?q=80&w=1200&auto=format&fit=crop" alt="Personas colaborando" loading="lazy" />
+						<figcaption>Grupo de trabajo</figcaption>
+					</button>
+				</figure>
+
+				<figure class="card" data-category="product" data-title="Auriculares">
+					<button class="card-btn" aria-label="Abrir Auriculares">
+						<img data-src="https://images.unsplash.com/photo-1585386959984-a4155228e0bf?q=80&w=1200&auto=format&fit=crop" alt="Auriculares sobre mesa" loading="lazy" />
+						<figcaption>Auriculares</figcaption>
+					</button>
+				</figure>
+
+				<figure class="card" data-category="nature" data-title="Lago sereno">
+					<button class="card-btn" aria-label="Abrir Lago sereno">
+						<img data-src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1200&auto=format&fit=crop&sat=-20" alt="Lago al atardecer" loading="lazy" />
+						<figcaption>Lago sereno</figcaption>
+					</button>
+				</figure>
+
+				<figure class="card" data-category="architecture" data-title="Rascacielos">
+					<button class="card-btn" aria-label="Abrir Rascacielos">
+						<img data-src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?q=80&w=1200&auto=format&fit=crop" alt="Rascacielos desde abajo" loading="lazy" />
+						<figcaption>Rascacielos</figcaption>
+					</button>
+				</figure>
+
+				<figure class="card" data-category="people" data-title="Sonrisa contagiosa">
+					<button class="card-btn" aria-label="Abrir Sonrisa contagiosa">
+						<img data-src="https://images.unsplash.com/photo-1545996124-1b5f1b2b6e52?q=80&w=1200&auto=format&fit=crop" alt="Primer plano de sonrisa" loading="lazy" />
+						<figcaption>Sonrisa contagiosa</figcaption>
+					</button>
+				</figure>
+
+			</section>
+		</main>
+
+		<!-- Lightbox / Modal -->
+		<div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
+			<button class="lightbox-close" aria-label="Cerrar">✕</button>
+			<button class="lightbox-prev" aria-label="Anterior">‹</button>
+			<div class="lightbox-content">
+				<img id="lightbox-image" alt="" />
+				<p id="lightbox-caption"></p>
+			</div>
+			<button class="lightbox-next" aria-label="Siguiente">›</button>
+		</div>
+
+		<script src="scripts.js" defer></script>
+	</body>
+</html>
+
